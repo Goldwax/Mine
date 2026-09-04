@@ -1,2 +1,2 @@
 # Mine
-My firsi project
+My first project
